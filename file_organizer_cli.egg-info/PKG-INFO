@@ -1,0 +1,87 @@
+Metadata-Version: 2.4
+Name: file-organizer-cli
+Version: 1.0.0
+Summary: Organize files by type automatically - CLI tool
+Home-page: https://github.com/PantaClementino/web-security-blog
+Author: Security Toolkit Pro
+Author-email: gilmend97@gmail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Environment :: Console
+Classifier: Topic :: Utilities
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: requires-python
+Dynamic: summary
+
+# File Organizer CLI 📁
+
+Organize your messy folders automatically by file type.
+
+## Installation
+
+```bash
+pip install file-organizer-cli
+```
+
+## Usage
+
+```bash
+# Preview what would happen (no files moved)
+file-organizer ~/Downloads --preview
+
+# Actually organize files
+file-organizer ~/Downloads
+```
+
+## Categories
+
+Files are automatically sorted into these folders:
+
+| Category | Extensions |
+|----------|-----------|
+| images | .jpg, .jpeg, .png, .gif, .bmp, .svg, .webp |
+| documents | .pdf, .doc, .docx, .txt, .xls, .xlsx, .ppt, .pptx |
+| videos | .mp4, .avi, .mov, .mkv, .wmv, .flv |
+| audio | .mp3, .wav, .flac, .aac, .ogg, .m4a |
+| archives | .zip, .rar, .7z, .tar, .gz, .bz2 |
+| code | .py, .js, .html, .css, .java, .cpp, .c, .go, .rs |
+| data | .json, .csv, .xml, .yaml, .yml, .sql |
+| other | Everything else |
+
+## Example
+
+Before:
+```
+Downloads/
+  photo.jpg
+  report.pdf
+  song.mp3
+  script.py
+  data.csv
+```
+
+After `file-organizer ~/Downloads`:
+```
+Downloads/
+  images/photo.jpg
+  documents/report.pdf
+  audio/song.mp3
+  code/script.py
+  data/data.csv
+```
+
+## More Python Tools
+
+Check out my [Python Automation Toolkit](https://gilmend.gumroad.com/l/ijenps) - 9 tested scripts that save 10+ hours weekly. Only €12.
+
+## License
+
+MIT
